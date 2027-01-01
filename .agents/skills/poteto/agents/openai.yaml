@@ -1,0 +1,4 @@
+interface:
+  display_name: "土豆姐工作法"
+  short_description: "通过反向采访明确目标，用基准测试和反例验证优化与重构成果"
+  default_prompt: "使用 $poteto 找出这个项目的性能瓶颈，实施优化并验证结果。"
