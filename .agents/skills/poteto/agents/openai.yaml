@@ -1,4 +1,6 @@
 interface:
-  display_name: "土豆姐工作法"
-  short_description: "通过反向采访明确目标，用基准测试和反例验证优化与重构成果"
-  default_prompt: "使用 $poteto 找出这个项目的性能瓶颈，实施优化并验证结果。"
+  display_name: "土豆姐模式 · pstack 中文版"
+  short_description: "按中文意图选择工程流程，实测性能、寻找反例、验证最终交付"
+  default_prompt: "使用 $poteto 检查当前改动的影响范围，给出可以复现的反例。"
+policy:
+  allow_implicit_invocation: true
